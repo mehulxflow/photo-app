@@ -1,0 +1,26 @@
+<svg viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)" />
+  <path
+    d="M158 346H372C417.287 346 454 309.287 454 264C454 222.084 422.545 187.506 382.01 182.607C366.35 128.731 316.627 89.3 257.562 89.3C185.936 89.3 127.871 147.365 127.871 218.991C127.871 221.125 127.923 223.249 128.025 225.359C87.183 232.084 56.02 267.556 56.02 310.333C56.02 330.022 71.981 346 91.67 346H158Z"
+    fill="white"
+    fill-opacity="0.96"
+  />
+  <path
+    d="M255 292V192M255 192L212 235M255 192L298 235"
+    stroke="url(#arrowGrad)"
+    stroke-width="26"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <defs>
+    <linearGradient id="bgGrad" x1="40" y1="24" x2="472" y2="488" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9CB1F8" />
+      <stop offset="0.52" stop-color="#7B93EE" />
+      <stop offset="1" stop-color="#5B78E5" />
+    </linearGradient>
+    <linearGradient id="arrowGrad" x1="212" y1="192" x2="298" y2="292" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6883E8" />
+      <stop offset="1" stop-color="#4F6BD9" />
+    </linearGradient>
+  </defs>
+</svg>
